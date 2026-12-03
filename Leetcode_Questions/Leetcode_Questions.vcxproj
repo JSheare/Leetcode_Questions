@@ -146,6 +146,7 @@
     <ClCompile Include="113_Path_Sum_II.cpp" />
     <ClCompile Include="114_Flatten_BT_To_Linked_List.cpp" />
     <ClCompile Include="115_Distinct_Subsequences.cpp" />
+    <ClCompile Include="116_Populating_Next_Right_Pointers.cpp" />
     <ClCompile Include="11_Container_Most_Water.cpp" />
     <ClCompile Include="121_Best_Time_to_Buy_and_Sell_Stock.cpp" />
     <ClCompile Include="1235_Maximum_Profit_In_Job_Scheduling.cpp" />
@@ -339,6 +340,7 @@
     <ClCompile Include="Combination_Sum_II.cpp" />
     <ClCompile Include="FreqStack.cpp" />
     <ClCompile Include="Graph.cpp" />
+    <ClCompile Include="HybridNode.cpp" />
     <ClCompile Include="LinkedList.cpp" />
     <ClCompile Include="LRUCache.cpp" />
     <ClCompile Include="MedianFinder.cpp" />
@@ -360,6 +362,7 @@
     <ClInclude Include="DisjointSet.h" />
     <ClInclude Include="FreqStack.h" />
     <ClInclude Include="Graph.h" />
+    <ClInclude Include="HybridNode.h" />
     <ClInclude Include="LinkedList.h" />
     <ClInclude Include="ListNode.h" />
     <ClInclude Include="LRUCache.h" />

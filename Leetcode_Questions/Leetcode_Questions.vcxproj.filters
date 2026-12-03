@@ -687,6 +687,12 @@
     <ClCompile Include="115_Distinct_Subsequences.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="116_Populating_Next_Right_Pointers.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HybridNode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BinaryTree.h">
@@ -750,6 +756,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="SudokuMask.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HybridNode.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
