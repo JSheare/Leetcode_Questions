@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-std::vector<int> searchRange(std::vector<int>& nums, int target)
+static std::vector<int> searchRange(std::vector<int>& nums, int target)
 {
     if (nums.empty())
         return { -1, -1 };

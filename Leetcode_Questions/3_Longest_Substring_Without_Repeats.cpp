@@ -4,7 +4,7 @@
 #include <vector>
 #include <string>
 
-int lengthOfLongestSubstring(std::string s)
+static int lengthOfLongestSubstring(std::string s)
 {
     if (s.length() == 0)
         return 0;

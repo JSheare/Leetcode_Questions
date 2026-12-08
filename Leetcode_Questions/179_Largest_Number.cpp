@@ -4,7 +4,7 @@
 #include <string>
 #include <algorithm>
 
-std::string largestNumber(std::vector<int>& nums)
+static std::string largestNumber(std::vector<int>& nums)
 {
     std::vector<std::string> numStrs;
     for (auto& num : nums)

@@ -3,7 +3,7 @@
 #include <vector>
 #include <queue>
 
-std::vector<int> findOrder(int numCourses, std::vector<std::vector<int>>& prerequisites)
+static std::vector<int> findOrder(int numCourses, std::vector<std::vector<int>>& prerequisites)
 {
     std::vector<std::vector<int>> adjacency(numCourses);
     std::vector<int> indegree(numCourses, 0);

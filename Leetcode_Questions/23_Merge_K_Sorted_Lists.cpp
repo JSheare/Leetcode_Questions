@@ -8,7 +8,7 @@
 
 // Divide and conquer merge sort approach
 #if 0
-ListNode* mergeLists(ListNode* list1, ListNode* list2)
+static ListNode* mergeLists(ListNode* list1, ListNode* list2)
 {
     if (!list1)
         return list2;
@@ -38,7 +38,7 @@ ListNode* mergeLists(ListNode* list1, ListNode* list2)
     return dummy.next;
 }
 
-ListNode* mergeKLists(std::vector<ListNode*>& lists)
+static ListNode* mergeKLists(std::vector<ListNode*>& lists)
 {
     if (lists.empty())
         return nullptr;
@@ -58,7 +58,7 @@ ListNode* mergeKLists(std::vector<ListNode*>& lists)
 
 // Priority queue approach
 #if 1
-ListNode* mergeKLists(std::vector<ListNode*>& lists)
+static ListNode* mergeKLists(std::vector<ListNode*>& lists)
 {
     auto comp{ [](ListNode* a, ListNode* b) {return a->val > b->val; } };
     std::priority_queue<ListNode*, std::vector<ListNode*>, decltype(comp)> pq(comp);

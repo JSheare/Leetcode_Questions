@@ -5,7 +5,7 @@
 #include <utility>
 
 
-void nextPermutation(std::vector<int>& v) {
+static void nextPermutation(std::vector<int>& v) {
     if (v.size() == 1)
         return;
 

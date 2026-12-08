@@ -14,7 +14,7 @@ In cases where n < 0, you can obviously just flip the sign of n and invert a and
 
 // Recursive solution  (O(log(n)) time complexity, O(log(n)) space complexity)
 #if 0
-double myPow(double x, int n)
+static double myPow(double x, int n)
 {
     if (n == 0)
         return 1.0;
@@ -38,7 +38,7 @@ double myPow(double x, int n)
 
 // Iterative solution (O(log(n)) time complexity, O(1) space complexity)
 #if 1
-double myPow(double x, int n)
+static double myPow(double x, int n)
 {
     double num{ 1.0 };
     long long nn{ n };

@@ -3,7 +3,7 @@
 #include <vector>
 #include <string>
 
-void parenthesisHelper(std::vector<std::string>& combos, std::string& combo, int nOpen, int nClose)
+static void parenthesisHelper(std::vector<std::string>& combos, std::string& combo, int nOpen, int nClose)
 {
     if (!nOpen && !nClose)
     {
@@ -24,7 +24,7 @@ void parenthesisHelper(std::vector<std::string>& combos, std::string& combo, int
     }
 }
 
-std::vector<std::string> generateParenthesis(int n)
+static std::vector<std::string> generateParenthesis(int n)
 {
     std::vector<std::string> combos;
     std::string combo;

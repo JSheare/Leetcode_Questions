@@ -5,7 +5,7 @@
 #include <unordered_set>
 
 #if 1
-bool containsDuplicate(std::vector<int>& nums)
+static bool containsDuplicate(std::vector<int>& nums)
 {
     std::sort(nums.begin(), nums.end());
     for (int i{ 1 }; i < nums.size(); ++i)
@@ -19,7 +19,7 @@ bool containsDuplicate(std::vector<int>& nums)
 
 // Another solution that uses a set instead. This one is faster (O(n) vs. O(nlogn)), but uses more memory
 #if 0
-bool containsDuplicate(std::vector<int>& nums)
+static bool containsDuplicate(std::vector<int>& nums)
 {
     std::unordered_set<int> values;
     values.reserve(nums.size());

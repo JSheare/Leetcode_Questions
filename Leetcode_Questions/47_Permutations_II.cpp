@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-void pUBacktrack(std::vector<int>& nums, std::vector<std::vector<int>>& result, std::vector<char>& used, std::vector<int>& perm)
+static void pUBacktrack(std::vector<int>& nums, std::vector<std::vector<int>>& result, std::vector<char>& used, std::vector<int>& perm)
 {
     if (perm.size() == nums.size())
     {
@@ -23,7 +23,7 @@ void pUBacktrack(std::vector<int>& nums, std::vector<std::vector<int>>& result, 
     }
 }
 
-std::vector<std::vector<int>> permuteUnique(std::vector<int>& nums)
+static std::vector<std::vector<int>> permuteUnique(std::vector<int>& nums)
 {
     std::sort(nums.begin(), nums.end());
     std::vector<std::vector<int>> result;

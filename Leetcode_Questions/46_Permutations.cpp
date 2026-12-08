@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-void backtrack(std::vector<int>& nums, std::vector<std::vector<int>>& result, std::vector<int>& perm, std::vector<bool>& used)
+static void backtrack(std::vector<int>& nums, std::vector<std::vector<int>>& result, std::vector<int>& perm, std::vector<bool>& used)
 {
 	if (perm.size() == nums.size())
 	{
@@ -23,7 +23,7 @@ void backtrack(std::vector<int>& nums, std::vector<std::vector<int>>& result, st
 	}
 }
 
-std::vector<std::vector<int>> permute(std::vector<int>& nums)
+static std::vector<std::vector<int>> permute(std::vector<int>& nums)
 {
 	std::vector<std::vector<int>> result;
 	std::vector<int> perm;

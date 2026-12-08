@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-int maxArea(std::vector<int>& height)
+static int maxArea(std::vector<int>& height)
 {
     int left{ 0 };
     int right{ static_cast<int>(height.size()) - 1 };

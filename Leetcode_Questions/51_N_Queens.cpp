@@ -3,7 +3,7 @@
 #include <vector>
 #include <string>
 
-void nQueensHelper(std::vector<std::vector<std::string>>& solutions, std::vector<std::string>& board, std::vector<int>& columns, int row)
+static void nQueensHelper(std::vector<std::vector<std::string>>& solutions, std::vector<std::string>& board, std::vector<int>& columns, int row)
 {
     if (row < 0)
     {
@@ -46,7 +46,7 @@ void nQueensHelper(std::vector<std::vector<std::string>>& solutions, std::vector
     }
 }
 
-std::vector<std::vector<std::string>> solveNQueens(int n)
+static std::vector<std::vector<std::string>> solveNQueens(int n)
 {
     std::vector<std::vector<std::string>> solutions;
     std::vector<std::string> board(n, std::string(n, '.'));

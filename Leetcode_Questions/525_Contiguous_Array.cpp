@@ -4,8 +4,7 @@
 #include <unordered_map>
 #include <algorithm>
 
-
-int findMaxLength(std::vector<int>& nums)
+static int findMaxLength(std::vector<int>& nums)
 {
     std::unordered_map<int, int> mp;
     mp[0] = -1;

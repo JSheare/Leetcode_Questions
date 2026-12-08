@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-double findMedianSortedArrays(std::vector<int>& nums1, std::vector<int>& nums2)
+static double findMedianSortedArrays(std::vector<int>& nums1, std::vector<int>& nums2)
 {
     // Math is predicated on the assumption that nums1 is the shorter one
     if (nums1.size() > nums2.size())

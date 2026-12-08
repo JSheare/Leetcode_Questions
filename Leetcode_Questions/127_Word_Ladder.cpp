@@ -5,7 +5,7 @@
 #include <string>
 #include <vector>
 
-int ladderLength(std::string beginWord, std::string endWord, std::vector<std::string>& wordList)
+static int ladderLength(std::string beginWord, std::string endWord, std::vector<std::string>& wordList)
 {
     std::unordered_set<std::string> words(wordList.begin(), wordList.end());
     std::queue<std::string> q;

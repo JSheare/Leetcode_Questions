@@ -4,7 +4,7 @@
 #include <string>
 #include <algorithm>
 
-int characterReplacement(std::string s, int k)
+static int characterReplacement(std::string s, int k)
 {
     if (s.length() == 1)
         return 1;

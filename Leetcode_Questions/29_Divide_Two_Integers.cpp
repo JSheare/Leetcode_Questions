@@ -2,7 +2,7 @@
 #include <cassert>
 #include <climits>
 
-int divide(int dividend, int divisor)
+static int divide(int dividend, int divisor)
 {
     if (dividend == divisor)
         return 1;

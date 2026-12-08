@@ -3,7 +3,7 @@
 #include <algorithm>
 #include <vector>
 
-std::vector<std::vector<int>> threeSum(std::vector<int>& nums)
+static std::vector<std::vector<int>> threeSum(std::vector<int>& nums)
 {
     std::sort(nums.begin(), nums.end());
     std::vector<std::vector<int>> answer;
@@ -38,7 +38,7 @@ std::vector<std::vector<int>> threeSum(std::vector<int>& nums)
 
 // A more general answer with a target parameter
 #if 0
-std::vector<std::vector<int>> threeSum(std::vector<int>& nums, int target)
+static std::vector<std::vector<int>> threeSum(std::vector<int>& nums, int target)
 {
     std::sort(nums.begin(), nums.end());
     std::vector<std::vector<int>> answer;

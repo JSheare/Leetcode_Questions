@@ -5,7 +5,7 @@
 
 #include "WSTrie.h"
 
-WSTrie* buildTrie(std::vector<std::string>& words)
+static WSTrie* buildTrie(std::vector<std::string>& words)
 {
     WSTrie* root{ new WSTrie() };
     for (int i{ 0 }; i < words.size(); ++i)
@@ -25,7 +25,7 @@ WSTrie* buildTrie(std::vector<std::string>& words)
     return root;
 }
 
-void decrementPath(WSTrie* node, const std::string& word)
+static void decrementPath(WSTrie* node, const std::string& word)
 {
     for (char c : word)
     {
@@ -35,7 +35,7 @@ void decrementPath(WSTrie* node, const std::string& word)
     }
 }
 
-void wordSearchDFS(std::vector<std::vector<char>>& board, std::vector<std::string>& words, WSTrie* root, std::vector<std::string>& found, WSTrie* node, int i, int j)
+static void wordSearchDFS(std::vector<std::vector<char>>& board, std::vector<std::string>& words, WSTrie* root, std::vector<std::string>& found, WSTrie* node, int i, int j)
 {
     char c{ board[i][j] };
     if (c == '*' || !node->children[c - 'a'])
@@ -65,7 +65,7 @@ void wordSearchDFS(std::vector<std::vector<char>>& board, std::vector<std::strin
     board[i][j] = c;
 }
 
-std::vector<std::string> findWords(std::vector<std::vector<char>>& board, std::vector<std::string>& words)
+static std::vector<std::string> findWords(std::vector<std::vector<char>>& board, std::vector<std::string>& words)
 {
     WSTrie* root{ buildTrie(words) };
     std::vector<std::string> found;

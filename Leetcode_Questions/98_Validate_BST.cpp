@@ -4,7 +4,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-bool verify(TreeNode* root, long long minVal, long long maxVal)
+static bool verify(TreeNode* root, long long minVal, long long maxVal)
 {
     if (!root)
         return true;
@@ -14,7 +14,7 @@ bool verify(TreeNode* root, long long minVal, long long maxVal)
     return false;
 }
 
-bool isValidBST(TreeNode* root)
+static bool isValidBST(TreeNode* root)
 {
     return verify(root, -1000000000000, 1000000000000);
 }

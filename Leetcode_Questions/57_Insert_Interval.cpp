@@ -3,7 +3,7 @@
 #include <algorithm>
 #include <vector>
 
-std::vector<std::vector<int>> insert(std::vector<std::vector<int>>& intervals, std::vector<int>& newInterval)
+static std::vector<std::vector<int>> insert(std::vector<std::vector<int>>& intervals, std::vector<int>& newInterval)
 {
     std::vector<std::vector<int>> answer;
     int i{ 0 };

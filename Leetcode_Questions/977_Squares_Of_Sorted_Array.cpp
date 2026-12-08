@@ -3,7 +3,7 @@
 #include <vector>
 #include <cstdlib>
 
-std::vector<int> sortedSquares(std::vector<int>& nums)
+static std::vector<int> sortedSquares(std::vector<int>& nums)
 {
     std::vector<int> squares(nums.size(), 0);
     int left{ 0 };

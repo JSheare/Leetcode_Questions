@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-int firstMissingPositive(std::vector<int>& nums)
+static int firstMissingPositive(std::vector<int>& nums)
 {
     // For an array of length n, the smallest positive integer not in the array is either on the range [1, n]
     // or, if the array already contains numbers 1-n, n + 1

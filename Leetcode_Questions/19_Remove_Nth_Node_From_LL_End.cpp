@@ -6,7 +6,7 @@
 
 // Faster and more memory-efficient, but leaks memory
 # if 0
-ListNode* removeNthFromEnd(ListNode* head, int n)
+static ListNode* removeNthFromEnd(ListNode* head, int n)
 {
     ListNode* first{ head };
     ListNode* second{ head };
@@ -29,7 +29,7 @@ ListNode* removeNthFromEnd(ListNode* head, int n)
 #endif
 
 #if 1
-ListNode* removeNthFromEnd(ListNode* head, int n)
+static ListNode* removeNthFromEnd(ListNode* head, int n)
 {
     ListNode* first{ head };
     ListNode* second{ head };

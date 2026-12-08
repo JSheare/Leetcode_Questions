@@ -7,7 +7,7 @@
 
 // Iterative Solution
 #if 0
-bool isSymmetric(TreeNode* root)
+static bool isSymmetric(TreeNode* root)
 {
     if (!root->left && !root->right)
         return true;
@@ -55,7 +55,7 @@ bool isSymmetric(TreeNode* root)
 
 // Recursive Solution
 #if 1
-bool isMirror(TreeNode* left, TreeNode* right)
+static bool isMirror(TreeNode* left, TreeNode* right)
 {
     if (!left && !right)
         return true;
@@ -68,7 +68,7 @@ bool isMirror(TreeNode* left, TreeNode* right)
         isMirror(left->left, right->right));
 }
 
-bool isSymmetric(TreeNode* root)
+static bool isSymmetric(TreeNode* root)
 {
     if (!root->left && !root->right)
         return true;

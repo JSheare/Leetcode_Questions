@@ -5,7 +5,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-void markTree(TreeNode* root, TreeNode*& prev, TreeNode*& first, TreeNode*& end)
+static void markTree(TreeNode* root, TreeNode*& prev, TreeNode*& first, TreeNode*& end)
 {
     // Inorder traversal
     if (!root)
@@ -28,7 +28,7 @@ void markTree(TreeNode* root, TreeNode*& prev, TreeNode*& first, TreeNode*& end)
     markTree(root->right, prev, first, end);
 }
 
-void recoverTree(TreeNode* root)
+static void recoverTree(TreeNode* root)
 {
     TreeNode* prev{ nullptr };
     TreeNode* first{ nullptr };

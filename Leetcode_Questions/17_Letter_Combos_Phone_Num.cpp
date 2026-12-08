@@ -4,7 +4,7 @@
 #include <string>
 #include <unordered_map>
 
-void makeCombos(std::string& digits, std::unordered_map<char, std::vector<char>>& mappings, std::vector<std::string>& combos,
+static void makeCombos(std::string& digits, std::unordered_map<char, std::vector<char>>& mappings, std::vector<std::string>& combos,
     int index, std::string& combo)
 {
     if (index == digits.length())
@@ -20,7 +20,7 @@ void makeCombos(std::string& digits, std::unordered_map<char, std::vector<char>>
     }
 }
 
-std::vector<std::string> letterCombinations(std::string digits)
+static std::vector<std::string> letterCombinations(std::string digits)
 {
     if (digits.length() == 0)
         return {};

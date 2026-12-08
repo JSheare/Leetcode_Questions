@@ -5,7 +5,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-TreeNode* arrayToTree(std::vector<int>& nums, int left, int right)
+static TreeNode* arrayToTree(std::vector<int>& nums, int left, int right)
 {
     if (left > right)
         return nullptr;
@@ -17,7 +17,7 @@ TreeNode* arrayToTree(std::vector<int>& nums, int left, int right)
     return node;
 }
 
-TreeNode* sortedArrayToBST(std::vector<int>& nums)
+static TreeNode* sortedArrayToBST(std::vector<int>& nums)
 {
     return arrayToTree(nums, 0, static_cast<int>(nums.size()) - 1);
 }

@@ -6,7 +6,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-int height(TreeNode* root)
+static int height(TreeNode* root)
 {
     if (!root)
         return 0;
@@ -25,7 +25,7 @@ int height(TreeNode* root)
     return 1 + std::max(leftHeight, rightHeight);
 }
 
-bool isBalanced(TreeNode* root)
+static bool isBalanced(TreeNode* root)
 {
     return height(root) != -1;
 }

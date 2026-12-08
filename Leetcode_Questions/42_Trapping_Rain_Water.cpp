@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-int trap(std::vector<int>& height)
+static int trap(std::vector<int>& height)
 {
     int n{ static_cast<int>(height.size()) };
     if (n <= 2)

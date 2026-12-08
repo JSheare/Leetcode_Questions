@@ -4,7 +4,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-TreeNode* invertTree(TreeNode* root)
+static TreeNode* invertTree(TreeNode* root)
 {
 	if (!root)
 	{

@@ -4,7 +4,7 @@
 #include <unordered_map>
 #include <vector>
 
-bool isScrambleHelper(std::unordered_map<std::string, bool>& cache, std::string& s1, std::string& s2)
+static bool isScrambleHelper(std::unordered_map<std::string, bool>& cache, std::string& s1, std::string& s2)
 {
     if (s1 == s2)
         return true;
@@ -49,7 +49,7 @@ bool isScrambleHelper(std::unordered_map<std::string, bool>& cache, std::string&
     return false;
 }
 
-bool isScramble(std::string s1, std::string s2)
+static bool isScramble(std::string s1, std::string s2)
 {
     std::unordered_map<std::string, bool> cache;
     return isScrambleHelper(cache, s1, s2);

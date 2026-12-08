@@ -4,7 +4,7 @@
 #include <algorithm>
 #include <string>
 
-int longestValidParentheses(std::string s)
+static int longestValidParentheses(std::string s)
 {
     int longest{ 0 };
     std::stack<int> st;

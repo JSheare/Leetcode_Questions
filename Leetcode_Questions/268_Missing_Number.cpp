@@ -12,7 +12,7 @@
 // By 3, every number from the actual sum cancels out its corresponding number from the expected sum, 
 // leaving us with the missing number.
 #if 0
-int missingNumber(std::vector<int>& nums)
+static int missingNumber(std::vector<int>& nums)
 {
     int xorry{ 0 };
     for (int i{ 0 }; i < nums.size(); ++i)
@@ -27,7 +27,7 @@ int missingNumber(std::vector<int>& nums)
 
 // Math solution
 #if 1
-int missingNumber(std::vector<int>& nums)
+static int missingNumber(std::vector<int>& nums)
 {
     int n{ static_cast<int>(nums.size()) };
     int sum{ 0 };

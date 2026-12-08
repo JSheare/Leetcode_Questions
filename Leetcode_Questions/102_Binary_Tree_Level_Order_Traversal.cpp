@@ -6,7 +6,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-std::vector<std::vector<int>> levelOrder(TreeNode* root)
+static std::vector<std::vector<int>> levelOrder(TreeNode* root)
 {
     std::vector<std::vector<int>> answer;
     if (!root)

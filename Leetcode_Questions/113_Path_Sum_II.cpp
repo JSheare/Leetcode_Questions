@@ -5,7 +5,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-void pathSumDFS(TreeNode* root, int targetSum, std::vector<std::vector<int>>& paths, std::vector<int>& path)
+static void pathSumDFS(TreeNode* root, int targetSum, std::vector<std::vector<int>>& paths, std::vector<int>& path)
 {
     if (!root)
         return;
@@ -21,7 +21,7 @@ void pathSumDFS(TreeNode* root, int targetSum, std::vector<std::vector<int>>& pa
     path.pop_back();
 }
 
-std::vector<std::vector<int>> pathSum(TreeNode* root, int targetSum)
+static std::vector<std::vector<int>> pathSum(TreeNode* root, int targetSum)
 {
     if (!root)
         return {};

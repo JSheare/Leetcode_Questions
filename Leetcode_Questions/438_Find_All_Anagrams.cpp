@@ -7,7 +7,7 @@
 
 // easier-to-understand sliding window approach
 #if 0
-std::vector<int> findAnagrams(std::string s, std::string p)
+static std::vector<int> findAnagrams(std::string s, std::string p)
 {
     if (p.length() > s.length())
         return {};
@@ -51,7 +51,7 @@ std::vector<int> findAnagrams(std::string s, std::string p)
 
 // More efficient sliding window approach
 #if 1
-std::vector<int> findAnagrams(std::string s, std::string p)
+static std::vector<int> findAnagrams(std::string s, std::string p)
 {
     int m{ static_cast<int>(p.length()) };
     std::vector<int> indices;

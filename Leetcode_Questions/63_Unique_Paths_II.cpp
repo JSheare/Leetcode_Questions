@@ -4,7 +4,7 @@
 
 // Recursive bottom-up dp
 # if 0
-int traverseObstacles(std::vector<std::vector<int>>& grid, std::vector<std::vector<int>>& dp, int i, int j)
+static int traverseObstacles(std::vector<std::vector<int>>& grid, std::vector<std::vector<int>>& dp, int i, int j)
 {
     if (i == grid.size() || j == grid[0].size() || grid[i][j] == 1)
         return 0;
@@ -19,7 +19,7 @@ int traverseObstacles(std::vector<std::vector<int>>& grid, std::vector<std::vect
     return dp[i][j];
 }
 
-int uniquePathsWithObstacles(std::vector<std::vector<int>>& obstacleGrid)
+static int uniquePathsWithObstacles(std::vector<std::vector<int>>& obstacleGrid)
 {
     std::vector<std::vector<int>> dp(obstacleGrid.size(), std::vector(obstacleGrid[0].size(), -1));
     return traverseObstacles(obstacleGrid, dp, 0, 0);
@@ -28,7 +28,7 @@ int uniquePathsWithObstacles(std::vector<std::vector<int>>& obstacleGrid)
 
 // Iterative space-optimized bottom-up dp
 #if 1
-int uniquePathsWithObstacles(std::vector<std::vector<int>>& obstacleGrid)
+static int uniquePathsWithObstacles(std::vector<std::vector<int>>& obstacleGrid)
 {
     std::vector<long long> dp(obstacleGrid[0].size(), 0);
     dp[0] = obstacleGrid[0][0] == 0 ? 1 : 0;

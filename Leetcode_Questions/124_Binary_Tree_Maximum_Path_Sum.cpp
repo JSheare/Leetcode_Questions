@@ -5,7 +5,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-int maxPathSumHelper(TreeNode* node, int& currMax)
+static int maxPathSumHelper(TreeNode* node, int& currMax)
 {
     if (!node)
         return 0;
@@ -21,7 +21,7 @@ int maxPathSumHelper(TreeNode* node, int& currMax)
 }
 
 
-int maxPathSum(TreeNode* root)
+static int maxPathSum(TreeNode* root)
 {
     int currMax{ root->val };
     maxPathSumHelper(root, currMax);

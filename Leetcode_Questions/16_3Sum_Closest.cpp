@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-int threeSumClosest(std::vector<int>& nums, int target)
+static int threeSumClosest(std::vector<int>& nums, int target)
 {
     std::sort(nums.begin(), nums.end());
     int best{ INT_MAX };

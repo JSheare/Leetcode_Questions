@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-void subsetsWithDupHelper(std::vector<int>& nums, std::vector<std::vector<int>>& powerSet, std::vector<int>& subset, int start)
+static void subsetsWithDupHelper(std::vector<int>& nums, std::vector<std::vector<int>>& powerSet, std::vector<int>& subset, int start)
 {
     powerSet.push_back(subset);
     for (int i{ start }; i < nums.size(); ++i)
@@ -18,7 +18,7 @@ void subsetsWithDupHelper(std::vector<int>& nums, std::vector<std::vector<int>>&
     }
 }
 
-std::vector<std::vector<int>> subsetsWithDup(std::vector<int>& nums)
+static std::vector<std::vector<int>> subsetsWithDup(std::vector<int>& nums)
 {
     std::sort(nums.begin(), nums.end());
     std::vector<int> subset;

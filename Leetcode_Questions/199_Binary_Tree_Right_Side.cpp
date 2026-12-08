@@ -10,7 +10,7 @@
 
 // DFS approach
 #if 0
-void traverse(TreeNode* root, int level, std::unordered_set<int>& visited, std::vector<int>& view)
+static void traverse(TreeNode* root, int level, std::unordered_set<int>& visited, std::vector<int>& view)
 {
     if (!root)
         return;
@@ -24,7 +24,7 @@ void traverse(TreeNode* root, int level, std::unordered_set<int>& visited, std::
     traverse(root->left, level + 1, visited, view);
 }
 
-std::vector<int> rightSideView(TreeNode* root)
+static std::vector<int> rightSideView(TreeNode* root)
 {
     std::unordered_set<int> visited;
     std::vector<int> view;
@@ -35,7 +35,7 @@ std::vector<int> rightSideView(TreeNode* root)
 
 // BFS approach
 #if 1
-std::vector<int> rightSideView(TreeNode* root)
+static std::vector<int> rightSideView(TreeNode* root)
 {
     if (!root)
         return {};

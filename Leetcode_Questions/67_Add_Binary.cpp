@@ -3,7 +3,7 @@
 #include <string>
 #include <algorithm>
 
-std::string addBinary(std::string a, std::string b)
+static std::string addBinary(std::string a, std::string b)
 {
     std::string result;
     int i{ static_cast<int>(a.length()) - 1 };

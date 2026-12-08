@@ -2,7 +2,7 @@
 #include <cassert>
 #include <string>
 
-int lengthOfLastWord(std::string s)
+static int lengthOfLastWord(std::string s)
 {
     int count{ 0 };
     for (int i{ static_cast<int>(s.size()) - 1 }; i >= 0; --i)

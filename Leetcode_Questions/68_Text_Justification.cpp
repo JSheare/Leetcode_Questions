@@ -3,7 +3,7 @@
 #include <vector>
 #include <string>
 
-std::vector<std::string> fullJustify(std::vector<std::string>& words, int maxWidth)
+static std::vector<std::string> fullJustify(std::vector<std::string>& words, int maxWidth)
 {
     std::vector<std::string> lines;
     int start{ 0 };

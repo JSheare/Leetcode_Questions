@@ -3,7 +3,7 @@
 #include <deque>
 #include <string>
 
-std::string simplifyPath(std::string path)
+static std::string simplifyPath(std::string path)
 {
     std::deque<std::string> dq;
     // Filling the deque with directory/file names

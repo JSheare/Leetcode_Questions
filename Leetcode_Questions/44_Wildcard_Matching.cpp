@@ -5,7 +5,7 @@
 
 // Dynamic programming solution (similar to question 10)
 #if 0
-bool isMatch(std::string s, std::string p)
+static bool isMatch(std::string s, std::string p)
 {
     // dp[i][j] describes if the substring from 0 to i - 1 is a match with the subpattern from 0 to j - 1
     std::vector<std::vector<char>> dp(s.size() + 1, std::vector<char>(p.size() + 1, 0));
@@ -33,7 +33,7 @@ bool isMatch(std::string s, std::string p)
 
 // Greedy two pointer solution
 #if 1
-bool isMatch(std::string s, std::string p)
+static bool isMatch(std::string s, std::string p)
 {
     int i{ 0 };
     int j{ 0 };

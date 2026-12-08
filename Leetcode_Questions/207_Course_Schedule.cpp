@@ -3,7 +3,7 @@
 #include <vector>
 #include <queue>
 
-bool canFinish(int numCourses, std::vector<std::vector<int>>& prerequisites)
+static bool canFinish(int numCourses, std::vector<std::vector<int>>& prerequisites)
 {
     std::vector<std::vector<int>> adjacency(numCourses);  // Courses that a course is a prereq for (outgoing edges)
     std::vector<int> indegree(numCourses, 0);  // Num of prereqs a course has (num of incoming edges)

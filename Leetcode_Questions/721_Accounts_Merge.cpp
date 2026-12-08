@@ -8,7 +8,7 @@
 
 // Solved this one using union find as opposed to some kind of graph setup. See DisjointSet.h for implementation
 
-std::vector<std::vector<std::string>> accountsMerge(std::vector<std::vector<std::string>>& accounts)
+static std::vector<std::vector<std::string>> accountsMerge(std::vector<std::vector<std::string>>& accounts)
 {
     // Linking emails with account ids using union
     DisjointSet<int> ds;

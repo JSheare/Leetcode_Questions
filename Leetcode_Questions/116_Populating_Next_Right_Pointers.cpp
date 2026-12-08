@@ -6,7 +6,7 @@
 
 // Modified BFS solution
 #if 0
-HybridNode* connect(HybridNode* root)
+static HybridNode* connect(HybridNode* root)
 {
     if (!root)
         return root;
@@ -38,7 +38,7 @@ HybridNode* connect(HybridNode* root)
 
 // Traversal solution
 #if 1
-HybridNode* connect(HybridNode* root)
+static HybridNode* connect(HybridNode* root)
 {
     HybridNode* leftmost{ root };
     while (leftmost && leftmost->left)

@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 
-std::string minWindow(std::string s, std::string t)
+static std::string minWindow(std::string s, std::string t)
 {
     if (s.length() < t.length())
         return "";

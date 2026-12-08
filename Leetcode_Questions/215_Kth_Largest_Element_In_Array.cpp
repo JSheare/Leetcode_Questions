@@ -8,7 +8,7 @@
 
 // Min-heap solution
 #if 1
-int findKthLargest(std::vector<int>& nums, int k)
+static int findKthLargest(std::vector<int>& nums, int k)
 {
     std::priority_queue<int, std::vector<int>, std::greater<int>> pq(nums.begin(), nums.begin() + k);
     for (int i{ k }; i < nums.size(); ++i)
@@ -25,7 +25,7 @@ int findKthLargest(std::vector<int>& nums, int k)
 
 // Quickselect solution
 #if 0
-int findKthLargest(std::vector<int>& nums, int k)
+static int findKthLargest(std::vector<int>& nums, int k)
 {
     int left{ 0 };
     int right{ static_cast<int>(nums.size()) - 1 };
@@ -61,7 +61,7 @@ int findKthLargest(std::vector<int>& nums, int k)
 
 // Standard library partial sorting solution (best performance, but a little lame)
 #if 0
-int findKthLargest(std::vector<int>& nums, int k)
+static int findKthLargest(std::vector<int>& nums, int k)
 {
     std::nth_element(nums.begin(), nums.end() - k, nums.end());
     return nums[nums.size() - k];

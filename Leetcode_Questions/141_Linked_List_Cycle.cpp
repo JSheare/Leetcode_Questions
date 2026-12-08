@@ -4,7 +4,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* makeCycle(LinkedList& list, int origin, int target)
+static ListNode* makeCycle(LinkedList& list, int origin, int target)
 {
     ListNode* head{ list.getHead() };
     ListNode* current{ head };
@@ -28,7 +28,7 @@ ListNode* makeCycle(LinkedList& list, int origin, int target)
 
 }
 
-void removeCycle(ListNode* head, int origin, LinkedList list)
+static void removeCycle(ListNode* head, int origin, LinkedList list)
 {
     ListNode* current{ head };
     while (current)
@@ -43,7 +43,7 @@ void removeCycle(ListNode* head, int origin, LinkedList list)
     list.setHead(head);
 }
 
-bool hasCycle(ListNode* head)
+static bool hasCycle(ListNode* head)
 {
     ListNode* slow{ head };
     ListNode* fast{ head };

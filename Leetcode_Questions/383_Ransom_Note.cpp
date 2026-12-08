@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 
-bool canConstruct(std::string ransomNote, std::string magazine)
+static bool canConstruct(std::string ransomNote, std::string magazine)
 {
     if (ransomNote.length() > magazine.length())
         return false;

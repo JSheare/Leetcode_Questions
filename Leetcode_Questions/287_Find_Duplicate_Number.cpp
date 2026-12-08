@@ -4,7 +4,7 @@
 
 // Binary search solution
 #if 0
-int findDuplicate(std::vector<int>& nums)
+static int findDuplicate(std::vector<int>& nums)
 {
     int low{ 1 };
     int high{ static_cast<int>(nums.size()) - 1 };
@@ -29,7 +29,7 @@ int findDuplicate(std::vector<int>& nums)
 
 // Two pointers cycle solution
 #if 1
-int findDuplicate(std::vector<int>& nums)
+static int findDuplicate(std::vector<int>& nums)
 {
     int slow{ nums[0] };
     int fast{ nums[0] };

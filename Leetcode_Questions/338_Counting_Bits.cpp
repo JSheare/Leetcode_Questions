@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-std::vector<int> countBits(int n)
+static std::vector<int> countBits(int n)
 {
     std::vector<int> numBits(n + 1);
     for (int i{ 1 }; i <= n; ++i)

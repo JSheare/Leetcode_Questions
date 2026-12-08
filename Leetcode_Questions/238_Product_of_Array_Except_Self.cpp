@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-std::vector<int> productExceptSelf(std::vector<int>& nums)
+static std::vector<int> productExceptSelf(std::vector<int>& nums)
 {
     int n{ static_cast<int>(nums.size()) };
     std::vector<int> answer(n, 1);

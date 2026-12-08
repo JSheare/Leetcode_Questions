@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-void rotate(std::vector<int>& nums, int k)
+static void rotate(std::vector<int>& nums, int k)
 {
     k = k % nums.size();
     if (k == 0)

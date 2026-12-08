@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-int canCompleteCircuit(std::vector<int>& gas, std::vector<int>& cost)
+static int canCompleteCircuit(std::vector<int>& gas, std::vector<int>& cost)
 {
     int total{ 0 };
     int tank{ 0 };

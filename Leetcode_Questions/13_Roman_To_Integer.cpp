@@ -2,7 +2,7 @@
 #include <cassert>
 #include <string>
 
-int romanVal(char c)
+static int romanVal(char c)
 {
     switch (c)
     {
@@ -17,7 +17,7 @@ int romanVal(char c)
     return 0;
 }
 
-int romanToInt(std::string s)
+static int romanToInt(std::string s)
 {
     int ans{ 0 };
     for (int i{ 0 }; i < s.length(); ++i)

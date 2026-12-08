@@ -4,7 +4,7 @@
 #include <tuple>
 #include <algorithm>
 
-int jobScheduling(std::vector<int>& startTime, std::vector<int>& endTime, std::vector<int>& profit)
+static int jobScheduling(std::vector<int>& startTime, std::vector<int>& endTime, std::vector<int>& profit)
 {
     // Sorting jobs based on their end times
     std::vector<std::tuple<int, int, int>> jobs;

@@ -1,7 +1,7 @@
 #include <iostream>
 #include <cassert>
 
-int mySqrt(int x)
+static int mySqrt(int x)
 {
     if (x == 0)
         return x;

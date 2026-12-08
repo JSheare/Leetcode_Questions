@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-int findMin(std::vector<int>& nums)
+static int findMin(std::vector<int>& nums)
 {
     int left{ 0 };
     int right{ static_cast<int>(nums.size()) - 1 };

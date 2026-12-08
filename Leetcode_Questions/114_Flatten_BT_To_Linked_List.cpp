@@ -7,7 +7,7 @@
 
 // Recursive solution (O(n) space)
 #if 0
-void flattenHelper(std::stack<TreeNode*>& st, TreeNode* root)
+static void flattenHelper(std::stack<TreeNode*>& st, TreeNode* root)
 {
     // Doing a pre-order traversal of the tree and keeping track of the order with a stack
     st.push(root);
@@ -18,7 +18,7 @@ void flattenHelper(std::stack<TreeNode*>& st, TreeNode* root)
         flattenHelper(st, root->right);
 }
 
-void flatten(TreeNode* root)
+static void flatten(TreeNode* root)
 {
     if (!root)
         return;
@@ -40,7 +40,7 @@ void flatten(TreeNode* root)
 
 // In-place Morris-traversal-like solution (O(1) space)
 #if 1
-void flatten(TreeNode* root)
+static void flatten(TreeNode* root)
 {
     TreeNode* curr{ root };
     while (curr)

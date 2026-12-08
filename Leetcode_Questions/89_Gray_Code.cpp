@@ -3,7 +3,7 @@
 #include <vector>
 #include <cmath>
 
-std::vector<int> grayCode(int n)
+static std::vector<int> grayCode(int n)
 {
     std::vector<int> codeSequence;
     int limit{ static_cast<int>(std::pow(2, n)) };

@@ -2,7 +2,7 @@
 #include <cassert>
 #include <string>
 
-bool isPalindrome(std::string& s)
+static bool isPalindrome(std::string& s)
 {
 	int left{ 0 };
 	int right{ static_cast<int>(s.length()) - 1 };

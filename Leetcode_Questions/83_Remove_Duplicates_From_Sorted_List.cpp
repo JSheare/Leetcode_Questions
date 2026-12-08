@@ -4,7 +4,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* deleteDuplicates(ListNode* head)
+static ListNode* deleteDuplicates(ListNode* head)
 {
     if (head == nullptr || head->next == nullptr)
         return head;

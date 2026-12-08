@@ -2,7 +2,7 @@
 #include <cassert>
 #include <string>
 
-int lengthFromCenter(std::string& s, int left, int right)
+static int lengthFromCenter(std::string& s, int left, int right)
 {
     while (left >= 0 && right < s.length() && s[left] == s[right])
     {
@@ -12,7 +12,7 @@ int lengthFromCenter(std::string& s, int left, int right)
     return (right - 1) - (left + 1) + 1;
 }
 
-std::string longestPalindrome(std::string s)
+static std::string longestPalindrome(std::string s)
 {
     int maxLen{ 0 };
     int maxInd{ 0 };

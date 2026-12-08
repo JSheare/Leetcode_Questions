@@ -6,7 +6,7 @@
 #include <utility>
 #include <algorithm>
 
-std::vector<std::string> topKFrequent(std::vector<std::string>& words, int k)
+static std::vector<std::string> topKFrequent(std::vector<std::string>& words, int k)
 {
     std::unordered_map<std::string, int> freq;
     for (auto& word : words)

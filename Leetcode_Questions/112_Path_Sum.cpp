@@ -4,7 +4,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-bool hasPathSum(TreeNode* root, int targetSum)
+static bool hasPathSum(TreeNode* root, int targetSum)
 {
     if (!root)
         return false;

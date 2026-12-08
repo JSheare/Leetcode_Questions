@@ -5,7 +5,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-void pathSumDFS(TreeNode* root, std::unordered_map<long, int>& ps, int& count, long sum, int targetSum)
+static void pathSumDFS(TreeNode* root, std::unordered_map<long, int>& ps, int& count, long sum, int targetSum)
 {
     if (!root)
         return;
@@ -28,7 +28,7 @@ void pathSumDFS(TreeNode* root, std::unordered_map<long, int>& ps, int& count, l
     --ps[sum];  // Removing this node's prefix sum when we're done looking at all the paths that include it
 }
 
-int pathSum(TreeNode* root, int targetSum)
+static int pathSum(TreeNode* root, int targetSum)
 {
     std::unordered_map<long, int> ps;
     int count{ 0 };

@@ -5,7 +5,7 @@
 
 // Regular dynamic programming solution
 #if 0
-int rob(std::vector<int>& nums)
+static int rob(std::vector<int>& nums)
 {
     if (nums.size() == 1)
         return nums[0];
@@ -23,7 +23,7 @@ int rob(std::vector<int>& nums)
 
 // Space-optimized dynamic programming solution
 #if 1
-int rob(std::vector<int>& nums)
+static int rob(std::vector<int>& nums)
 {
     if (nums.size() == 1)
         return nums[0];

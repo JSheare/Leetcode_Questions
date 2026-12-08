@@ -5,7 +5,7 @@
 
 // Postfix-ish solution
 #if 0
-int calculate(std::string s)
+static int calculate(std::string s)
 {
     auto precedence = [](char c) {return c == '*' || c == '/'; };
     std::stack<char> ops;
@@ -49,7 +49,7 @@ int calculate(std::string s)
 
 // In-place solution
 #if 1
-int calculate(std::string s)
+static int calculate(std::string s)
 {
     int result{ 0 };
     int lastNum{ 0 };

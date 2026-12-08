@@ -4,7 +4,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* addTwoNumbers(ListNode* l1, ListNode* l2)
+static ListNode* addTwoNumbers(ListNode* l1, ListNode* l2)
 {
     ListNode dummy{};
     ListNode* curr{ &dummy };

@@ -3,7 +3,7 @@
 #include <vector>
 #include <unordered_map>
 
-int subarraySum(std::vector<int>& nums, int k)
+static int subarraySum(std::vector<int>& nums, int k)
 {
     int numSubarrays{ 0 };
     int sum{ 0 };

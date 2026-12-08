@@ -6,7 +6,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-TreeNode* buildSubtree(std::vector<int>& preorder, std::unordered_map<int, int>& map, int& index, int start, int end)
+static TreeNode* buildSubtree(std::vector<int>& preorder, std::unordered_map<int, int>& map, int& index, int start, int end)
 {
     if (end < start)
         return nullptr;
@@ -18,7 +18,7 @@ TreeNode* buildSubtree(std::vector<int>& preorder, std::unordered_map<int, int>&
     return root;
 }
 
-TreeNode* buildTree(std::vector<int>& preorder, std::vector<int>& inorder)
+static TreeNode* buildTree(std::vector<int>& preorder, std::vector<int>& inorder)
 {
     std::unordered_map<int, int> map;
     for (int i{ 0 }; i < inorder.size(); ++i)

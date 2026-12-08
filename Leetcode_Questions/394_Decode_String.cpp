@@ -7,7 +7,7 @@
 
 // Recursive solution
 #if 0
-std::string recurse(std::string& s, int& i)
+static std::string recurse(std::string& s, int& i)
 {
     std::string substr;
     while (i < s.length() && s[i] != ']')
@@ -33,7 +33,7 @@ std::string recurse(std::string& s, int& i)
     return substr;
 }
 
-std::string decodeString(std::string s)
+static std::string decodeString(std::string s)
 {
     int i{ 0 };
     return recurse(s, i);
@@ -42,7 +42,7 @@ std::string decodeString(std::string s)
 
 // Stack-based solution
 #if 1
-std::string decodeString(std::string s)
+static std::string decodeString(std::string s)
 {
     std::string decoded;
     std::stack<int> numS;

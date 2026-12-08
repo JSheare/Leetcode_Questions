@@ -2,17 +2,17 @@
 #include <cassert>
 #include <functional>
 
-bool bad1(int version)
+static bool bad1(int version)
 {
 	return version >= 4;
 }
 
-bool bad2(int version)
+static bool bad2(int version)
 {
 	return version >= 1;
 }
 
-int firstBadVersion(int n, std::function<bool(int)> isBadVersion)
+static int firstBadVersion(int n, std::function<bool(int)> isBadVersion)
 {
     int low{ 0 };
     int high{ n };

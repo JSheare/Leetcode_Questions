@@ -4,7 +4,7 @@
 #include <stack>
 #include <algorithm>
 
-int maximalRectangle(std::vector<std::vector<char>>& matrix)
+static int maximalRectangle(std::vector<std::vector<char>>& matrix)
 {
     // This solution is kind of an extension of the one from "Largest Rectangle in Histogram"
     // The big difference is that we make/update the histogram with info from each row of the matrix as we go

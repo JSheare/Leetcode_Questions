@@ -6,7 +6,7 @@
 
 // Map/priority queue solution
 #if 0
-int leastInterval(std::vector<char>& tasks, int n)
+static int leastInterval(std::vector<char>& tasks, int n)
 {
     std::priority_queue<int> pq;
     std::vector<int> mp(26, 0);
@@ -48,7 +48,7 @@ int leastInterval(std::vector<char>& tasks, int n)
 
 // Formula solution
 #if 1
-int leastInterval(std::vector<char>& tasks, int n)
+static int leastInterval(std::vector<char>& tasks, int n)
 {
     std::vector<int> mp(26, 0);
     int maxFreq{ 0 };

@@ -6,7 +6,7 @@
 #include "Node.h"
 #include "Graph.h"
 
-Node* cloneGraph(Node* node)
+static Node* cloneGraph(Node* node)
 {
     if (!node)
         return nullptr;

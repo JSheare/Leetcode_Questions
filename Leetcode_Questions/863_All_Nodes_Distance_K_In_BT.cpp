@@ -6,7 +6,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-std::vector<int> distanceK(TreeNode* root, TreeNode* target, int k)
+static std::vector<int> distanceK(TreeNode* root, TreeNode* target, int k)
 {
     if (k == 0)
         return { target->val };

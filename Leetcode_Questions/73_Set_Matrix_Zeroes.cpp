@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-void setZeroes(std::vector<std::vector<int>>& matrix)
+static void setZeroes(std::vector<std::vector<int>>& matrix)
 {
     int col0{ 1 };
     for (int i{ 0 }; i < matrix.size(); ++i)

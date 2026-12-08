@@ -7,7 +7,7 @@
 
 // Bottom-up dynamic programming solution
 #if 0
-int minDistance(std::string word1, std::string word2)
+static int minDistance(std::string word1, std::string word2)
 {
     if (word1.size() == 0 || word2.size() == 0)
         return static_cast<int>(std::max(word1.size(), word2.size()));
@@ -43,7 +43,7 @@ int minDistance(std::string word1, std::string word2)
 
 // Space-optimized bottom-up dynamic programming solution
 #if 1
-int minDistance(std::string word1, std::string word2)
+static int minDistance(std::string word1, std::string word2)
 {
     if (word1.size() == 0 || word2.size() == 0)
         return static_cast<int>(std::max(word1.size(), word2.size()));

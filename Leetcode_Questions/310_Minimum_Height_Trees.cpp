@@ -3,7 +3,7 @@
 #include <vector>
 #include <queue>
 
-std::vector<int> findMinHeightTrees(int n, std::vector<std::vector<int>>& edges)
+static std::vector<int> findMinHeightTrees(int n, std::vector<std::vector<int>>& edges)
 {
     if (n == 1)
         return { 0 };

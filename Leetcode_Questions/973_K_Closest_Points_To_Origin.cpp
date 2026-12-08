@@ -5,7 +5,7 @@
 
 // Standard sorting solution
 #if 1
-std::vector<std::vector<int>> kClosest(std::vector<std::vector<int>>& points, int k)
+static std::vector<std::vector<int>> kClosest(std::vector<std::vector<int>>& points, int k)
 {
     std::vector<std::vector<int>> answer(k);
     std::sort(points.begin(), points.end(),
@@ -21,12 +21,12 @@ std::vector<std::vector<int>> kClosest(std::vector<std::vector<int>>& points, in
 
 // Quickselect solution
 #if 0
-double distance(std::vector<int>& coords)
+static double distance(std::vector<int>& coords)
 {
     return sqrt(pow(coords[0], 2) + pow(coords[1], 2));
 }
 
-int partition(std::vector<std::vector<int>>& points, int left, int right, int pivot)
+static int partition(std::vector<std::vector<int>>& points, int left, int right, int pivot)
 {
     swap(points[pivot], points[right]); // Move pivot to the end
     int storeIndex{ left };
@@ -42,7 +42,7 @@ int partition(std::vector<std::vector<int>>& points, int left, int right, int pi
     return storeIndex;
 }
 
-void quickSelect(std::vector<std::vector<int>>& points, int left, int right, int k)
+static void quickSelect(std::vector<std::vector<int>>& points, int left, int right, int k)
 {
     if (left == right)
         return;
@@ -58,7 +58,7 @@ void quickSelect(std::vector<std::vector<int>>& points, int left, int right, int
 
 }
 
-std::vector<std::vector<int>> kClosest(std::vector<std::vector<int>>& points, int k)
+static std::vector<std::vector<int>> kClosest(std::vector<std::vector<int>>& points, int k)
 {
     std::vector<std::vector<int>> answer(k);
     quickSelect(points, 0, static_cast<int>(points.size()) - 1, k);

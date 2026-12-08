@@ -6,7 +6,7 @@
 #include <unordered_map>
 #include <algorithm>
 
-bool isPalindrome(std::string& str, int left, int right)
+static bool isPalindrome(std::string& str, int left, int right)
 {
     while (left < right)
     {
@@ -16,7 +16,7 @@ bool isPalindrome(std::string& str, int left, int right)
     return true;
 }
 
-std::vector<std::vector<int>> palindromePairs(std::vector<std::string>& words)
+static std::vector<std::vector<int>> palindromePairs(std::vector<std::string>& words)
 {
     // There are two ways that two words word1 and word2 can make a valid palindrome pair:
     // word1 + word2 where word1 = reverse(word2)

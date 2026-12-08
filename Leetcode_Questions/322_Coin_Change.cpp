@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-int coinChange(std::vector<int>& coins, int amount)
+static int coinChange(std::vector<int>& coins, int amount)
 {
     std::vector<int> cache(amount + 1, amount + 1);
     cache[0] = 0;

@@ -2,7 +2,7 @@
 #include <cassert>
 #include <string>
 
-std::string convert(std::string s, int numRows)
+static std::string convert(std::string s, int numRows)
 {
     if (numRows == 1)
         return s;

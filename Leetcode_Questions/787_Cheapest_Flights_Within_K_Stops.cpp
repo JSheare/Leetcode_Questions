@@ -4,7 +4,7 @@
 #include <queue>
 #include <utility>
 
-int findCheapestPrice(int n, std::vector<std::vector<int>>& flights, int src, int dst, int k)
+static int findCheapestPrice(int n, std::vector<std::vector<int>>& flights, int src, int dst, int k)
 {
     // Note:
     // In the leetcode IDE I actually use an array of vectors of pairs for the graph

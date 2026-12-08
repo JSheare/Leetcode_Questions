@@ -8,7 +8,7 @@
 
 // Recursive DFS solution
 #if 0
-int minDepth(TreeNode* root)
+static int minDepth(TreeNode* root)
 {
     if (!root)
         return 0;
@@ -24,7 +24,7 @@ int minDepth(TreeNode* root)
 
 // Iterative BFS solution
 #if 1
-int minDepth(TreeNode* root)
+static int minDepth(TreeNode* root)
 {
     if (!root)
         return 0;

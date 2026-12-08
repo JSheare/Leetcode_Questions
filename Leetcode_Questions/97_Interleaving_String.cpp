@@ -5,7 +5,7 @@
 
 // Bottom-up dynamic programming solution
 #if 0
-bool isInterleave(std::string s1, std::string s2, std::string s3)
+static bool isInterleave(std::string s1, std::string s2, std::string s3)
 {
     if (s3.size() != s1.size() + s2.size())
         return false;
@@ -42,7 +42,7 @@ bool isInterleave(std::string s1, std::string s2, std::string s3)
 
 // Space-optimized bottom-up dynamic programming solution
 #if 1
-bool isInterleave(std::string s1, std::string s2, std::string s3)
+static bool isInterleave(std::string s1, std::string s2, std::string s3)
 {
     if (s3.size() != s1.size() + s2.size())
         return false;

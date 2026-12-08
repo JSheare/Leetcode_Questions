@@ -5,7 +5,7 @@
 
 // Dynamic programming solution
 #if 0
-int numDecodings(std::string s)
+static int numDecodings(std::string s)
 {
     if (s[0] == '0')
         return 0;
@@ -31,7 +31,7 @@ int numDecodings(std::string s)
 
 // Space-optimized dynamic programming solution
 #if 1
-int numDecodings(std::string s)
+static int numDecodings(std::string s)
 {
     if (s[0] == '0')
         return 0;

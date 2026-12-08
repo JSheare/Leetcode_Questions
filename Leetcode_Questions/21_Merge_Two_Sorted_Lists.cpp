@@ -3,7 +3,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* mergeTwoLists(ListNode* list1, ListNode* list2)
+static ListNode* mergeTwoLists(ListNode* list1, ListNode* list2)
 {
     if (!list1)
         return list2;

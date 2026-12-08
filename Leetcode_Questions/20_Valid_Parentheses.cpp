@@ -3,7 +3,7 @@
 #include <string>
 #include <stack>
 
-bool isValid(std::string s)
+static bool isValid(std::string s)
 {
 	if (s.length() < 2)
 		return false;

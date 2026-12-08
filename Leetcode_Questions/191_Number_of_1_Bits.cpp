@@ -1,7 +1,7 @@
 #include <iostream>
 #include <cassert>
 
-int hammingWeight(int n)
+static int hammingWeight(int n)
 {
     int counter{ 0 };
     while (n)

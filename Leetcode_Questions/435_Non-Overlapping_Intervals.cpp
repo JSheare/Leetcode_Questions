@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-int eraseOverlapIntervals(std::vector<std::vector<int>>& intervals)
+static int eraseOverlapIntervals(std::vector<std::vector<int>>& intervals)
 {
     // Sorting by the end of the interval prioritizes intervals that end earlier
     std::sort(intervals.begin(), intervals.end(), [&](auto& first, auto& second) {return first[1] < second[1]; });

@@ -6,7 +6,7 @@
 #include <algorithm>
 #include <queue>
 
-std::vector<int> smallestRange(std::vector<std::vector<int>>& nums)
+static std::vector<int> smallestRange(std::vector<std::vector<int>>& nums)
 {
     auto comp{ [&](std::pair<int, int>& a, std::pair<int, int>& b) {
         return nums[a.first][a.second] > nums[b.first][b.second]; } };

@@ -4,7 +4,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q)
+static TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q)
 {
 	if ((p->val >= root->val && q->val <= root->val) ||
 		p->val <= root->val && q->val >= root->val)

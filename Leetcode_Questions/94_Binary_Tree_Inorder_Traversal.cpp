@@ -8,7 +8,7 @@
 
 // Recursive solution
 #if 0
-void inorderTraversalHelper(std::vector<int>& values, TreeNode* root)
+static void inorderTraversalHelper(std::vector<int>& values, TreeNode* root)
 {
     if (!root)
         return;
@@ -28,7 +28,7 @@ std::vector<int> inorderTraversal(TreeNode* root)
 
 // Iterative solution
 #if 1
-std::vector<int> inorderTraversal(TreeNode* root)
+static std::vector<int> inorderTraversal(TreeNode* root)
 {
     std::vector<int> values;
     std::stack<TreeNode*> st;

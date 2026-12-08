@@ -7,7 +7,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-std::vector<std::vector<int>> zigzagLevelOrder(TreeNode* root)
+static std::vector<std::vector<int>> zigzagLevelOrder(TreeNode* root)
 {
     if (!root)
         return {};

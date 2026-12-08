@@ -6,7 +6,7 @@
 
 // Monotonic queue solution
 #if 0
-std::vector<int> maxSlidingWindow(std::vector<int>& nums, int k)
+static std::vector<int> maxSlidingWindow(std::vector<int>& nums, int k)
 {
     std::vector<int> maxes;
     std::deque<int> mq;  // Using this as a backing data structure for the monotonic queue
@@ -33,7 +33,7 @@ std::vector<int> maxSlidingWindow(std::vector<int>& nums, int k)
 
 // Dynamic programming solution (faster but (I think) less elegant, and less space-efficient)
 #if 1
-std::vector<int> maxSlidingWindow(std::vector<int>& nums, int k)
+static std::vector<int> maxSlidingWindow(std::vector<int>& nums, int k)
 {
     // Recording the accumulative maximum for k-sized blocks of the array, doing passes starting from both the left and the right
     // Doing left AND right passes is necessary because of the lack of advance information in each pass on its own

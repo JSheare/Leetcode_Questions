@@ -6,7 +6,7 @@
 
 // BFS solution
 #if 0
-void bfs(std::vector<std::vector<int>>& heights, std::queue<std::pair<int, int>>& q, std::vector<std::vector<int>>& visited, int m, int n)
+static void bfs(std::vector<std::vector<int>>& heights, std::queue<std::pair<int, int>>& q, std::vector<std::vector<int>>& visited, int m, int n)
 {
     int dx[4]{ 1, -1, 0, 0 };
     int dy[4]{ 0, 0, 1, -1 };
@@ -29,7 +29,7 @@ void bfs(std::vector<std::vector<int>>& heights, std::queue<std::pair<int, int>>
     }
 }
 
-std::vector<std::vector<int>> pacificAtlantic(std::vector<std::vector<int>>& heights)
+static std::vector<std::vector<int>> pacificAtlantic(std::vector<std::vector<int>>& heights)
 {
     int m{ static_cast<int>(heights.size()) };
     int n{ static_cast<int>(heights[0].size()) };
@@ -66,7 +66,7 @@ std::vector<std::vector<int>> pacificAtlantic(std::vector<std::vector<int>>& hei
 
 // DFS solution
 #if 1
-void dfs(std::vector<std::vector<int>>& heights, std::vector<std::vector<int>>& visited, int r, int c, int m, int n)
+static void dfs(std::vector<std::vector<int>>& heights, std::vector<std::vector<int>>& visited, int r, int c, int m, int n)
 {
     visited[r][c] = 1;
     if (r > 0 && !visited[r - 1][c] && heights[r - 1][c] >= heights[r][c])
@@ -81,7 +81,7 @@ void dfs(std::vector<std::vector<int>>& heights, std::vector<std::vector<int>>& 
         dfs(heights, visited, r, c + 1, m, n);
 }
 
-std::vector<std::vector<int>> pacificAtlantic(std::vector<std::vector<int>>& heights)
+static std::vector<std::vector<int>> pacificAtlantic(std::vector<std::vector<int>>& heights)
 {
     int m{ static_cast<int>(heights.size()) };
     int n{ static_cast<int>(heights[0].size()) };

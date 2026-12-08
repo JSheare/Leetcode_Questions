@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 
-bool isAnagram(const std::string& s, const std::string& t)
+static bool isAnagram(const std::string& s, const std::string& t)
 {
     if (s.length() != t.length())
         return false;

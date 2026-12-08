@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-std::vector<std::vector<int>> generateMatrix(int n)
+static std::vector<std::vector<int>> generateMatrix(int n)
 {
     int left{ 0 };
     int right{ n - 1 };

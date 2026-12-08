@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-std::vector<int> plusOne(std::vector<int>& digits)
+static std::vector<int> plusOne(std::vector<int>& digits)
 {
     for (int i{ static_cast<int>(digits.size()) - 1 }; i >= 0; --i)
     {

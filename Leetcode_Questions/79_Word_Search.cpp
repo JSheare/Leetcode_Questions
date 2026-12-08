@@ -5,7 +5,7 @@
 #include <utility>
 #include <queue>
 
-bool dfs(std::vector<std::vector<char>>& board, std::vector<std::vector<int>>& visited, std::string& word, 
+static bool dfs(std::vector<std::vector<char>>& board, std::vector<std::vector<int>>& visited, std::string& word, 
     int depth, int i, int j)
 {
     if (depth == word.length())
@@ -24,7 +24,7 @@ bool dfs(std::vector<std::vector<char>>& board, std::vector<std::vector<int>>& v
     return found;
 }
 
-bool exist(std::vector<std::vector<char>>& board, std::string word)
+static bool exist(std::vector<std::vector<char>>& board, std::string word)
 {
     if (word.length() > board.size() * board[0].size())
         return false;

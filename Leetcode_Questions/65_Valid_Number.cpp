@@ -3,7 +3,7 @@
 #include <cctype>
 #include <string>
 
-bool isNumber(std::string s)
+static bool isNumber(std::string s)
 {
     bool hasDigit{ false };
     bool hasDecimal{ false };

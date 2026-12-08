@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-int climbStairs(int n)
+static int climbStairs(int n)
 {
     std::vector<int> cache(n + 2, 0);
     cache[0] = 0;

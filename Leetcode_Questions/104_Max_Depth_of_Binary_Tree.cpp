@@ -5,7 +5,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-int maxDepth(TreeNode* root)
+static int maxDepth(TreeNode* root)
 {
     if (!root)
         return 0;

@@ -4,7 +4,7 @@
 
 // Full partition table solution (not as time efficient)
 #if 0
-bool isSubsetSum(std::vector<int>& nums, int sum)
+static bool isSubsetSum(std::vector<int>& nums, int sum)
 {
     std::vector<std::vector<bool>> part_table(nums.size() + 1, std::vector<bool>(sum + 1, false));
     for (int i{ 0 }; i <= nums.size(); ++i)
@@ -30,7 +30,7 @@ bool isSubsetSum(std::vector<int>& nums, int sum)
 #endif
 
 # if 1
-bool isSubsetSum(std::vector<int>& nums, int sum)
+static bool isSubsetSum(std::vector<int>& nums, int sum)
 {
     std::vector<int> dp(sum + 1, 0);
     dp[0] = 1;  // A sum of 0 will always be possible
@@ -48,7 +48,7 @@ bool isSubsetSum(std::vector<int>& nums, int sum)
 }
 #endif
 
-bool canPartition(std::vector<int>& nums)
+static bool canPartition(std::vector<int>& nums)
 {
     int sum{ 0 };
     for (auto& num: nums)

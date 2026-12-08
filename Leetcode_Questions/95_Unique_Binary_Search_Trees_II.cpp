@@ -7,7 +7,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-std::vector<TreeNode*> generateTreesHelper(int start, int end)
+static std::vector<TreeNode*> generateTreesHelper(int start, int end)
 {
     if (start > end)
         return { nullptr };
@@ -31,7 +31,7 @@ std::vector<TreeNode*> generateTreesHelper(int start, int end)
     return permutations;
 }
 
-std::vector<TreeNode*> generateTrees(int n)
+static std::vector<TreeNode*> generateTrees(int n)
 {
     return generateTreesHelper(1, n);
 }

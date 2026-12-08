@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-bool isValidSudoku(std::vector<std::vector<char>>& board)
+static bool isValidSudoku(std::vector<std::vector<char>>& board)
 {
     bool rows[9][9]{ {false} };
     bool columns[9][9]{ {false} };

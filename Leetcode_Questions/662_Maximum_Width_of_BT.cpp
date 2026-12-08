@@ -7,7 +7,7 @@
 #include "TreeNode.h"
 #include "BinaryTree.h"
 
-int widthOfBinaryTree(TreeNode* root)
+static int widthOfBinaryTree(TreeNode* root)
 {
     long long maxWidth{ 0 };
     std::queue<std::pair<TreeNode*, long long>> q;

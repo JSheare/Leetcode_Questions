@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-std::vector<std::vector<int>> merge(std::vector<std::vector<int>>& intervals)
+static std::vector<std::vector<int>> merge(std::vector<std::vector<int>>& intervals)
 {
     if (intervals.size() == 1)
         return intervals;

@@ -4,7 +4,7 @@
 #include "Treenode.h"
 #include "BinaryTree.h"
 
-bool isSameTree(TreeNode* root1, TreeNode* root2)
+static bool isSameTree(TreeNode* root1, TreeNode* root2)
 {
     if (!root1 && !root2)
         return true;
@@ -18,7 +18,7 @@ bool isSameTree(TreeNode* root1, TreeNode* root2)
     return false;
 }
 
-bool isSubtree(TreeNode* root, TreeNode* subRoot)
+static bool isSubtree(TreeNode* root, TreeNode* subRoot)
 {
     if (!root)
         return false;

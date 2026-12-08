@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-bool rotatedSearchII(std::vector<int>& nums, int target)
+static bool search (std::vector<int>& nums, int target)
 {
     int low{ 0 };
     int high{ static_cast<int>(nums.size()) - 1 };
@@ -41,10 +41,10 @@ int main()
 {
     // Provided test cases
     std::vector<int> test1{ 2, 5, 6, 0, 0, 1, 2 };
-    assert(rotatedSearchII(test1, 0) == true);
+    assert(search(test1, 0) == true);
 
     std::vector<int> test2{ 2, 5, 6, 0, 0, 1, 2 };
-    assert(rotatedSearchII(test2, 3) == false);
+    assert(search(test2, 3) == false);
 
     std::cout << "Success!\n";
 

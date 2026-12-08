@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-void rotate(std::vector<std::vector<int>>& matrix)
+static void rotate(std::vector<std::vector<int>>& matrix)
 {
     // Transposing the matrix
     for (int i{ 0 }; i < matrix.size(); ++i)

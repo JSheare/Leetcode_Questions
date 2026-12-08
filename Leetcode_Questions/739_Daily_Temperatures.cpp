@@ -3,7 +3,7 @@
 #include <vector>
 #include <stack>
 
-std::vector<int> dailyTemperatures(std::vector<int>& temperatures)
+static std::vector<int> dailyTemperatures(std::vector<int>& temperatures)
 {
     std::vector<int> wait(temperatures.size(), 0);
     std::stack<int> s;

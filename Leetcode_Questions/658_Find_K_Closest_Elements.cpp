@@ -7,7 +7,7 @@
 
 // Binary search/two pointers/priority queue solution (inside out)
 #if 0
-std::vector<int> findClosestElements(std::vector<int>& arr, int k, int x)
+static std::vector<int> findClosestElements(std::vector<int>& arr, int k, int x)
 {
     // Finding the location of the element (or closest) with a binary search
     int left{ static_cast<int>(lower_bound(arr.begin(), arr.end(), x) - arr.begin()) };
@@ -68,7 +68,7 @@ std::vector<int> findClosestElements(std::vector<int>& arr, int k, int x)
 
 // Two pointer approach (outside in)
 #if 1
-std::vector<int> findClosestElements(std::vector<int>& arr, int k, int x)
+static std::vector<int> findClosestElements(std::vector<int>& arr, int k, int x)
 {
     int left{ 0 };
     int right{ static_cast<int>(arr.size()) - 1 };

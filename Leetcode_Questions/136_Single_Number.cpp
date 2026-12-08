@@ -3,7 +3,7 @@
 #include <vector>
 
 // Operates on the principle that A XOR B XOR A = B, order is not important
-int singleNumber(std::vector<int>& nums)
+static int singleNumber(std::vector<int>& nums)
 {
     int single{ nums[0] };
     for (int i{ 1 }; i < nums.size(); ++i)

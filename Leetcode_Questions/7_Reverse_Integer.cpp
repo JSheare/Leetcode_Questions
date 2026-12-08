@@ -1,7 +1,7 @@
 #include <iostream>
 #include <cassert>
 
-int reverse(int x)
+static int reverse(int x)
 {
     int reversed{ 0 };
     while (x != 0)

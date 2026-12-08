@@ -7,7 +7,7 @@
 // Despite asking for a solution that runs in O(n) time, leetcode still accepts this one (which is O(nlogn) due to the sort)
 // Here for completeness, but it's not a proper solution
 #if 0
-int longestConsecutive(std::vector<int>& nums)
+static int longestConsecutive(std::vector<int>& nums)
 {
     if (!nums.size())
         return 0;
@@ -37,7 +37,7 @@ int longestConsecutive(std::vector<int>& nums)
 // Proper O(n) solution. Nested loops make it look like O(n^2) at first glance, but the while loop will never visit more than n elements across the whole
 // algorithm, so it's O(n + n) = O(n)
 #if 1
-int longestConsecutive(std::vector<int>& nums)
+static int longestConsecutive(std::vector<int>& nums)
 {
     int longest{ 0 };
     int currNum{ 0 };

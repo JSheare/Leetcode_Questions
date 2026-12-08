@@ -4,7 +4,7 @@
 #include <vector>
 #include <unordered_map>
 
-std::vector<int> findSubstring(std::string s, std::vector<std::string>& words)
+static std::vector<int> findSubstring(std::string s, std::vector<std::string>& words)
 {
     int length{ static_cast<int>(words[0].size()) };
     std::unordered_map<std::string, int> mp;

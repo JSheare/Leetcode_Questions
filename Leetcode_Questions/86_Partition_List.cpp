@@ -4,7 +4,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* partition(ListNode* head, int x)
+static ListNode* partition(ListNode* head, int x)
 {
     ListNode leftDummy;
     ListNode rightDummy;

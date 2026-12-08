@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-void backtrack(std::vector<int>& nums, int start, std::vector<int>& subset, std::vector<std::vector<int>>& power_set)
+static void backtrack(std::vector<int>& nums, int start, std::vector<int>& subset, std::vector<std::vector<int>>& power_set)
 {
     power_set.push_back(subset);
     for (int i{ start }; i < nums.size(); ++i)
@@ -13,7 +13,7 @@ void backtrack(std::vector<int>& nums, int start, std::vector<int>& subset, std:
     }
 }
 
-std::vector<std::vector<int>> subsets(std::vector<int>& nums)
+static std::vector<std::vector<int>> subsets(std::vector<int>& nums)
 {
     std::vector<std::vector<int>> power_set{};
     std::vector<int> subset;

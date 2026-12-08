@@ -7,7 +7,7 @@
 
 // Cleaner, but apparently slightly slower, solution
 #if 0
-ListNode* oddEvenList(ListNode* head)
+static ListNode* oddEvenList(ListNode* head)
 {
     if (!head || !head->next || !head->next->next)
         return head;
@@ -39,7 +39,7 @@ ListNode* oddEvenList(ListNode* head)
 #endif
 
 #if 1
-ListNode* oddEvenList(ListNode* head)
+static ListNode* oddEvenList(ListNode* head)
 {
     if (!head || !head->next)
         return head;

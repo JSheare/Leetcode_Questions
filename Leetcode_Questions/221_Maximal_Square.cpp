@@ -5,7 +5,7 @@
 
 // Standard dynamic programming solution
 #if 0
-int maximalSquare(std::vector<std::vector<char>>& matrix)
+static int maximalSquare(std::vector<std::vector<char>>& matrix)
 {
     if (matrix.size() == 0)
         return 0;
@@ -31,7 +31,7 @@ int maximalSquare(std::vector<std::vector<char>>& matrix)
 
 // Space-optimized dynamic programming solution
 #if 1
-int maximalSquare(std::vector<std::vector<char>>& matrix)
+static int maximalSquare(std::vector<std::vector<char>>& matrix)
 {
     if (matrix.size() == 0)
         return 0;

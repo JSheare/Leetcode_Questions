@@ -7,7 +7,7 @@
 
 // Solution with stack 
 #if 0
-void reorderList(ListNode* head)
+static void reorderList(ListNode* head)
 {
     if (!head || !head->next)
         return;
@@ -45,7 +45,7 @@ void reorderList(ListNode* head)
 
 // Solution with no stack (in place reverse instead)
 # if 1
-void reorderList(ListNode* head)
+static void reorderList(ListNode* head)
 {
     if (!head || !head->next)
         return;

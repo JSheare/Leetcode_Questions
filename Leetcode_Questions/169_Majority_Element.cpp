@@ -3,7 +3,7 @@
 #include <vector>
 
 // This is the Boyer-Moore majority vote algorithm
-int majorityElement(std::vector<int>& nums)
+static int majorityElement(std::vector<int>& nums)
 {
     int count{ 0 };
     int candidate{ 0 };

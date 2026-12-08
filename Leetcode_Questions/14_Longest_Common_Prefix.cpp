@@ -4,7 +4,7 @@
 #include <string>
 #include <algorithm>
 
-std::string longestCommonPrefix(std::vector<std::string>& strs)
+static std::string longestCommonPrefix(std::vector<std::string>& strs)
 {
     std::string prefix{ "" };
     std::sort(strs.begin(), strs.end());

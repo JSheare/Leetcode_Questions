@@ -4,7 +4,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* reverseBetween(ListNode* head, int left, int right)
+static ListNode* reverseBetween(ListNode* head, int left, int right)
 {
     if (!head || left == right)
         return head;

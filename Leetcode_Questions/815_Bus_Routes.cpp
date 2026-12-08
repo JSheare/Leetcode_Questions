@@ -9,7 +9,7 @@
 
 // Standard graph bfs solution
 #if 0
-int numBusesToDestination(std::vector<std::vector<int>>& routes, int source, int target)
+static int numBusesToDestination(std::vector<std::vector<int>>& routes, int source, int target)
 {
     std::unordered_map<int, std::vector<int>> stopMap;
     for (int i{ 0 }; i < routes.size(); ++i)
@@ -49,7 +49,7 @@ int numBusesToDestination(std::vector<std::vector<int>>& routes, int source, int
 
 // Modified Bellman-Ford algorithm solution
 #if 1
-int numBusesToDestination(std::vector<std::vector<int>>& routes, int source, int target)
+static int numBusesToDestination(std::vector<std::vector<int>>& routes, int source, int target)
 {
     if (source == target)
         return 0;

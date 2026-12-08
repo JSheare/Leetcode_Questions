@@ -5,7 +5,7 @@
 #include "LinkedList.h"
 
 //Merge sort algorithm
-ListNode* sortList(ListNode* head)
+static ListNode* sortList(ListNode* head)
 {
     if (!head || !head->next)
         return head;

@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-int search(const std::vector<int>& nums, int target)
+static int search(const std::vector<int>& nums, int target)
 {
     int low{ 0 };
     int high{ static_cast<int>(nums.size()) - 1 };

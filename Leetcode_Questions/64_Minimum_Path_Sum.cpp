@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-int minPathSum(std::vector<std::vector<int>>& grid)
+static int minPathSum(std::vector<std::vector<int>>& grid)
 {
     std::vector<int> dp(grid[0].size(), 0);
     for (int i{ 0 }; i < grid.size(); ++i)

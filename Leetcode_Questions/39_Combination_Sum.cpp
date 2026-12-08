@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-void backtrack(int index, std::vector<int>& candidates, int target, std::vector<int>& combo, std::vector<std::vector<int>>& result)
+static void backtrack(int index, std::vector<int>& candidates, int target, std::vector<int>& combo, std::vector<std::vector<int>>& result)
 {
 	if (target == 0)
 	{
@@ -19,7 +19,7 @@ void backtrack(int index, std::vector<int>& candidates, int target, std::vector<
 	return;
 }
 
-std::vector<std::vector<int>> combinationSum(std::vector<int>& candidates, int target)
+static std::vector<std::vector<int>> combinationSum(std::vector<int>& candidates, int target)
 {
 	std::vector<std::vector<int>> result;
 	std::vector<int> combo;

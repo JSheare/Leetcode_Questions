@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-int LIPSolve(std::vector<std::vector<int>>& matrix, std::vector<std::vector<int>>& dp, int prev, int i, int j)
+static int LIPSolve(std::vector<std::vector<int>>& matrix, std::vector<std::vector<int>>& dp, int prev, int i, int j)
 {
     if (i < 0 || i >= matrix.size() || j < 0 || j >= matrix[0].size() || matrix[i][j] <= prev)
         return 0;
@@ -18,7 +18,7 @@ int LIPSolve(std::vector<std::vector<int>>& matrix, std::vector<std::vector<int>
     return dp[i][j];
 }
 
-int longestIncreasingPath(std::vector<std::vector<int>>& matrix)
+static int longestIncreasingPath(std::vector<std::vector<int>>& matrix)
 {
     int maxPath{ 0 };
     std::vector<std::vector<int>> dp(matrix.size(), std::vector<int>(matrix[0].size()));

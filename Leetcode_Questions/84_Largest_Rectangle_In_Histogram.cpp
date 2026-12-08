@@ -4,7 +4,7 @@
 #include <stack>
 #include <algorithm>
 
-int largestRectangleArea(std::vector<int>& heights)
+static int largestRectangleArea(std::vector<int>& heights)
 {
     // Stack keeps track of potentially maximal rectangles that haven't been checked yet
     std::stack<int> st;

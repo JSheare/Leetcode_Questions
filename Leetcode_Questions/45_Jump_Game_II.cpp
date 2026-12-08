@@ -5,7 +5,7 @@
 
 // Bottom up dynamic programming solution
 #if 0
-int jump(std::vector<int>& nums)
+static int jump(std::vector<int>& nums)
 {
     std::vector<int> dp(nums.size(), 10001);
     dp[nums.size() - 1] = 0;
@@ -22,7 +22,7 @@ int jump(std::vector<int>& nums)
 
 // Greedy BFS-esque solution
 #if 1
-int jump(std::vector<int>& nums)
+static int jump(std::vector<int>& nums)
 {
     int i{ 0 };
     int maxReachable{ 0 };

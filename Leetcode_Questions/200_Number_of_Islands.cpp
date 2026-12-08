@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-void dfs(std::vector<std::vector<char>>& grid, int i, int j)
+static void dfs(std::vector<std::vector<char>>& grid, int i, int j)
 {
     if (i < 0 || j < 0 || i == grid.size() || j == grid[0].size() || grid[i][j] != '1')
         return;
@@ -14,7 +14,7 @@ void dfs(std::vector<std::vector<char>>& grid, int i, int j)
     dfs(grid, i, j + 1);
 }
 
-int numIslands(std::vector<std::vector<char>>& grid)
+static int numIslands(std::vector<std::vector<char>>& grid)
 {
     int count{ 0 };
     for (int i{ 0 }; i < grid.size(); ++i)

@@ -4,7 +4,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* rotateRight(ListNode* head, int k)
+static ListNode* rotateRight(ListNode* head, int k)
 {
     if (!head)
         return head;

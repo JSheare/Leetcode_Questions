@@ -4,7 +4,7 @@
 #include <string>
 #include <stack>
 
-int evalRPN(std::vector<std::string>& tokens)
+static int evalRPN(std::vector<std::string>& tokens)
 {
     std::stack<int> digits;
     for (std::string& token : tokens)

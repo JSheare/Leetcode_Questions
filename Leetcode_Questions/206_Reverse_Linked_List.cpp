@@ -3,7 +3,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* reverseList(ListNode* head)
+static ListNode* reverseList(ListNode* head)
 {
     if (!head || !head->next)
         return head;

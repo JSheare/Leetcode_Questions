@@ -4,7 +4,7 @@
 
 // Dynamic programming solution
 #if 1
-int combinationSum4(std::vector<int>& nums, int target)
+static int combinationSum4(std::vector<int>& nums, int target)
 {
     std::vector<unsigned long long> dp(target + 1, 0);
     dp[0] = 1;
@@ -22,7 +22,7 @@ int combinationSum4(std::vector<int>& nums, int target)
 
 // Recursion and memoization solution
 #if 0
-int solve(std::vector<int>& mem, std::vector<int>& nums, int target)
+static int solve(std::vector<int>& mem, std::vector<int>& nums, int target)
 {
     if (target == 0)
         return 1;
@@ -42,7 +42,7 @@ int solve(std::vector<int>& mem, std::vector<int>& nums, int target)
     return mem[target];
 }
 
-int combinationSum4(std::vector<int>& nums, int target)
+static int combinationSum4(std::vector<int>& nums, int target)
 {
     std::vector<int> mem(target + 1, -1);
     return solve(mem, nums, target);

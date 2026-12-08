@@ -29,7 +29,7 @@ int numDistinct(std::string s, std::string t)
 
 // Space-optimized bottom up dynamic programming solution
 # if 1
-int numDistinct(std::string s, std::string t)
+static int numDistinct(std::string s, std::string t)
 {
     std::vector<unsigned long long> dp(t.size());
     // As we compute a row, there are really only two values for each position that we need to save from the previous

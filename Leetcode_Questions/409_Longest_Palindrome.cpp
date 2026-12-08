@@ -5,7 +5,7 @@
 #include <vector>
 
 #if 1
-int longestPalindrome(std::string s)
+static int longestPalindrome(std::string s)
 {
     std::unordered_map<char, int> freq{};
     for (char c : s)
@@ -38,7 +38,7 @@ int longestPalindrome(std::string s)
 
 // Another solution that uses vectors instead of an unordered map. A little slower, but more memory-efficient
 #if 0
-int longestPalindrome(std::string s)
+static int longestPalindrome(std::string s)
 {
     std::vector<int> lowerFreq(26, 0);
     std::vector <int> upperFreq(26, 0);
@@ -89,7 +89,7 @@ int longestPalindrome(std::string s)
 }
 #endif
 
-# if 0
+#if 0
 int main()
 {
     // Provided test cases

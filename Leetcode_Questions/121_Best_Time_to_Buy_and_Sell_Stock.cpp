@@ -3,7 +3,7 @@
 #include <vector>
 #include <algorithm>
 
-int maxProfit(std::vector<int>& prices)
+static int maxProfit(std::vector<int>& prices)
 {
     if (prices.size() < 2)
         return 0;

@@ -7,7 +7,7 @@
 
 // Linear time solution
 #if 0
-bool isPalindrome(ListNode* head)
+static bool isPalindrome(ListNode* head)
 {
     if (!head || !head->next)
         return true;
@@ -40,7 +40,7 @@ bool isPalindrome(ListNode* head)
 
 // Linear time and constant space solution (modifies list)
 #if 1
-bool isPalindrome(ListNode* head)
+static bool isPalindrome(ListNode* head)
 {
     if (!head || !head->next)
         return true;

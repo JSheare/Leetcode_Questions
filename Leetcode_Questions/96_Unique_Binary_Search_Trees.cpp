@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-int numTrees(int n)
+static int numTrees(int n)
 {
     // For any root i in [1, n], there will be i - 1 nodes in the left subtree and n - i nodes in the right subtree
     // So, the number of permutations for root i is P(i - 1) * P(n - i)

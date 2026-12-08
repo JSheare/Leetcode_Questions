@@ -4,7 +4,7 @@
 #include <limits.h>
 #include <vector>
 
-int maxSubarray(std::vector<int>& nums)
+static int maxSubarray(std::vector<int>& nums)
 {
     int currentSum{ 0 };
     int currentMax{ INT_MIN };

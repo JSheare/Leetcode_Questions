@@ -3,7 +3,7 @@
 #include <vector>
 #include <unordered_map>
 
-std::vector<int> twoSum(std::vector<int>& nums, int target)
+static std::vector<int> twoSum(std::vector<int>& nums, int target)
 {
 	std::unordered_map<int, int> numsMap;
 	for (int i{ 0 }; i < nums.size(); ++i)

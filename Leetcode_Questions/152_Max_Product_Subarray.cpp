@@ -4,7 +4,7 @@
 #include <utility>
 #include <algorithm>
 
-int maxProduct(std::vector<int>& nums)
+static int maxProduct(std::vector<int>& nums)
 {
     int absMax{ nums[0] };
     int iMax{ nums[0] };

@@ -5,7 +5,7 @@
 #include <unordered_set>
 #include <algorithm>
 
-bool wordBreak(std::string s, std::vector<std::string>& wordDict)
+static bool wordBreak(std::string s, std::vector<std::string>& wordDict)
 {
     std::vector<bool> cache(s.size() + 1, false);  // Memoization for partition points
     cache[0] = true;

@@ -3,7 +3,7 @@
 #include <vector>
 #include <string>
 
-void restoreIpAddressesHelper(std::vector<std::string>& addresses, std::string& s, std::vector<std::string>& octets, int level, int start)
+static void restoreIpAddressesHelper(std::vector<std::string>& addresses, std::string& s, std::vector<std::string>& octets, int level, int start)
 {
     if (level == 4 && start == s.size())
     {
@@ -40,7 +40,7 @@ void restoreIpAddressesHelper(std::vector<std::string>& addresses, std::string& 
     }
 }
 
-std::vector<std::string> restoreIpAddresses(std::string s)
+static std::vector<std::string> restoreIpAddresses(std::string s)
 {
     if (s.size() < 4 || s.size() > 12)
         return {};

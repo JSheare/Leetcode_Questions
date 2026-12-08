@@ -6,7 +6,7 @@
 
 // Recursive solution
 # if 0
-ListNode* reverseKGroup(ListNode* head, int k)
+static ListNode* reverseKGroup(ListNode* head, int k)
 {
     if (!head)
         return head;
@@ -36,7 +36,7 @@ ListNode* reverseKGroup(ListNode* head, int k)
 
 // Iterative solution (O(1) memory usage)
 #if 1
-ListNode* reverseKGroup(ListNode* head, int k)
+static ListNode* reverseKGroup(ListNode* head, int k)
 {
     ListNode dummy;
     ListNode* oldTail{ &dummy };

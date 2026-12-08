@@ -2,7 +2,7 @@
 #include <cassert>
 #include <string>
 
-std::string countAndSay(int n)
+static std::string countAndSay(int n)
 {
     std::string base{ "1" };
     --n;

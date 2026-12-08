@@ -2,7 +2,7 @@
 #include <cassert>
 #include <string>
 
-int myAtoi(std::string s)
+static int myAtoi(std::string s)
 {
     int i{ 0 };
     bool sign{ true };

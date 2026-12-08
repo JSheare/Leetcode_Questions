@@ -6,7 +6,7 @@
 
 // Recursive solution
 #if 0
-ListNode* swapPairs(ListNode* head)
+static ListNode* swapPairs(ListNode* head)
 {
     if (!head || !head->next)
         return head;
@@ -21,7 +21,7 @@ ListNode* swapPairs(ListNode* head)
 
 // Iterative solution
 #if 1
-ListNode* swapPairs(ListNode* head)
+static ListNode* swapPairs(ListNode* head)
 {
     ListNode* prev{ nullptr };
     ListNode* curr{ head };

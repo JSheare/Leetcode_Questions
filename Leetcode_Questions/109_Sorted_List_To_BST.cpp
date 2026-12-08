@@ -8,7 +8,7 @@
 
 // Recursive two-pointers approach
 #if 0
-TreeNode* sortedListToBST(ListNode* head)
+static TreeNode* sortedListToBST(ListNode* head)
 {
     if (!head)
         return nullptr;
@@ -37,7 +37,7 @@ TreeNode* sortedListToBST(ListNode* head)
 
 // Node counting approach
 #if 1
-TreeNode* sortedListToBSTHelper(ListNode*& headRef, int n)
+static TreeNode* sortedListToBSTHelper(ListNode*& headRef, int n)
 {
     if (n <= 0)
         return nullptr;
@@ -54,7 +54,7 @@ TreeNode* sortedListToBSTHelper(ListNode*& headRef, int n)
     return root;
 }
 
-TreeNode* sortedListToBST(ListNode* head)
+static TreeNode* sortedListToBST(ListNode* head)
 {
     int count{ 0 };
     ListNode* curr{ head };

@@ -4,7 +4,7 @@
 #include <vector>
 #include <queue>
 
-std::vector<std::vector<int>> updateMatrix(std::vector<std::vector<int>>& mat)
+static std::vector<std::vector<int>> updateMatrix(std::vector<std::vector<int>>& mat)
 {
     int m{ static_cast<int>(mat.size()) };
     int n{ static_cast<int>(mat[0].size()) };

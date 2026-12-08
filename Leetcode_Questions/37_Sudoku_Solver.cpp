@@ -7,7 +7,7 @@
 
 // Brute force recursive backtrack solution
 #if 0
-bool isValidSudokuCell(std::vector<std::vector<char>>& board, int row, int col, char c)
+static bool isValidSudokuCell(std::vector<std::vector<char>>& board, int row, int col, char c)
 {
     for (int i{ 0 }; i < 9; ++i)
     {
@@ -21,7 +21,7 @@ bool isValidSudokuCell(std::vector<std::vector<char>>& board, int row, int col, 
     return true;
 }
 
-bool sudokuBacktrack(std::vector<std::vector<char>>& board) 
+static bool sudokuBacktrack(std::vector<std::vector<char>>& board) 
 {
     for (int i{ 0 }; i < 9; ++i)
     {
@@ -46,7 +46,7 @@ bool sudokuBacktrack(std::vector<std::vector<char>>& board)
     return true;
 }
 
-void solveSudoku(std::vector<std::vector<char>>& board)
+static void solveSudoku(std::vector<std::vector<char>>& board)
 {
     sudokuBacktrack(board);
 }
@@ -56,7 +56,7 @@ void solveSudoku(std::vector<std::vector<char>>& board)
 #if 1
 // See SudokuMask.h and SudokuMask.cpp for full implementation of the bit mask
 
-bool sudokuBacktrack(std::vector<std::vector<char>>& board, SudokuMask& mask, std::vector<std::pair<int, int>>& cells, int level)
+static bool sudokuBacktrack(std::vector<std::vector<char>>& board, SudokuMask& mask, std::vector<std::pair<int, int>>& cells, int level)
 {
     if (level == cells.size())
         return true;
@@ -91,7 +91,7 @@ bool sudokuBacktrack(std::vector<std::vector<char>>& board, SudokuMask& mask, st
     return false;
 }
 
-void solveSudoku(std::vector<std::vector<char>>& board)
+static void solveSudoku(std::vector<std::vector<char>>& board)
 {
     SudokuMask mask;
     std::vector<std::pair<int, int>> cells;

@@ -4,7 +4,7 @@
 #include <utility>
 
 // This is just the Dutch national flag algorithm
-void sortColors(std::vector<int>& nums)
+static void sortColors(std::vector<int>& nums)
 {
     int low{ 0 };
     int mid{ 0 };

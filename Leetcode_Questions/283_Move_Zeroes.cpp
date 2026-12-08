@@ -3,7 +3,7 @@
 #include <vector>
 #include <utility>
 
-void moveZeroes(std::vector<int>& nums)
+static void moveZeroes(std::vector<int>& nums)
 {
     if (nums.size() == 1)
         return;

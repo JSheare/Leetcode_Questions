@@ -3,7 +3,7 @@
 #include <vector>
 #include <stack>
 
-std::vector<int> asteroidCollision(std::vector<int>& asteroids)
+static std::vector<int> asteroidCollision(std::vector<int>& asteroids)
 {
     std::stack<int> s;
     for (auto& a : asteroids)

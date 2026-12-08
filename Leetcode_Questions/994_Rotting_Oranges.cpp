@@ -6,7 +6,7 @@
 #include <algorithm>
 
 #if 1
-int orangesRotting(std::vector<std::vector<int>>& grid)
+static int orangesRotting(std::vector<std::vector<int>>& grid)
 {
     std::queue<std::pair<std::pair<int, int>, int>> q;
     std::vector<std::vector<bool>> visited(
@@ -66,7 +66,7 @@ int orangesRotting(std::vector<std::vector<int>>& grid)
 
 // A more memory-efficient version (testing says that it's a little slower but I'm not so sure). Keeping it as an alt just in case
 #if 0
-int orangesRotting(std::vector<std::vector<int>>& grid)
+static int orangesRotting(std::vector<std::vector<int>>& grid)
 {
     std::queue<std::pair<std::pair<int, int>, int>> q;
     int freshCount{ 0 };

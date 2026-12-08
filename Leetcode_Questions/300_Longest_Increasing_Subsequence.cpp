@@ -5,7 +5,7 @@
 
 // Dynamic programming solution  (O(N^2) time complexity)
 #if 0
-int lengthOfLIS(std::vector<int>& nums)
+static int lengthOfLIS(std::vector<int>& nums)
 {
     std::vector<int> dp(nums.size(), 1);
     int maxLen{ 1 };
@@ -26,7 +26,7 @@ int lengthOfLIS(std::vector<int>& nums)
 
 // Binary search solution  (O(nlog(n) time complexity)
 #if 1
-int lengthOfLIS(std::vector<int>& nums)
+static int lengthOfLIS(std::vector<int>& nums)
 {
     std::vector<int> subseq;
     subseq.push_back(nums[0]);

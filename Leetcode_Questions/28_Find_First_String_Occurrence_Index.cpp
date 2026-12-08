@@ -2,7 +2,7 @@
 #include <cassert>
 #include <string>
 
-int strStr(std::string haystack, std::string needle)
+static int strStr(std::string haystack, std::string needle)
 {
     if (needle.size() > haystack.size())
         return -1;

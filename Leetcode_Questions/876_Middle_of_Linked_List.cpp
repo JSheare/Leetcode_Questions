@@ -4,7 +4,7 @@
 #include "ListNode.h"
 #include "LinkedList.h"
 
-ListNode* middleNode(ListNode* head)
+static ListNode* middleNode(ListNode* head)
 {
     ListNode* slow{ head };
     ListNode* fast{ head };

@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-bool canJump(std::vector<int>& nums)
+static bool canJump(std::vector<int>& nums)
 {
     int remainingJumps{ 0 };
     for (auto& num : nums)

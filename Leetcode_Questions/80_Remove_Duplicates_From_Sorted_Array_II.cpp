@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-int removeDuplicates(std::vector<int>& nums)
+static int removeDuplicates(std::vector<int>& nums)
 {
     if (nums.size() <= 2)
         return static_cast<int>(nums.size());
@@ -19,7 +19,7 @@ int removeDuplicates(std::vector<int>& nums)
     return left;
 }
 
-void testRemoveDuplicates(std::vector<int>& expected, std::vector<int>& nums, int k)
+static void testRemoveDuplicates(std::vector<int>& expected, std::vector<int>& nums, int k)
 {
     assert(k == expected.size());
 

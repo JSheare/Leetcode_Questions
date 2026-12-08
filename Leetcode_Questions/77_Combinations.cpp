@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-void combineHelper(std::vector<std::vector<int>>& combos, std::vector<int>& combo, int n, int k, int i)
+static void combineHelper(std::vector<std::vector<int>>& combos, std::vector<int>& combo, int n, int k, int i)
 {
     if (combo.size() == k)
     {
@@ -17,7 +17,7 @@ void combineHelper(std::vector<std::vector<int>>& combos, std::vector<int>& comb
     }
 }
 
-std::vector<std::vector<int>> combine(int n, int k)
+static std::vector<std::vector<int>> combine(int n, int k)
 {
     std::vector<std::vector<int>> combos;
     std::vector<int> combo;

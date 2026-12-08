@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-bool searchMatrix(std::vector<std::vector<int>>& matrix, int target)
+static bool searchMatrix(std::vector<std::vector<int>>& matrix, int target)
 {
     if (matrix.size() == 0)
         return false;

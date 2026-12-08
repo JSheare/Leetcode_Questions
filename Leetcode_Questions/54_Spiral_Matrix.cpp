@@ -2,7 +2,7 @@
 #include <cassert>
 #include <vector>
 
-std::vector<int> spiralOrder(std::vector<std::vector<int>>& matrix)
+static std::vector<int> spiralOrder(std::vector<std::vector<int>>& matrix)
 {
     std::vector<int> answer;
     int top{ 0 };

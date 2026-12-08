@@ -3,7 +3,7 @@
 #include <vector>
 #include <string>
 
-void nQueensIIHelper(std::vector<std::string>& board, std::vector<char>& columns, int& count, int row)
+static void nQueensIIHelper(std::vector<std::string>& board, std::vector<char>& columns, int& count, int row)
 {
     if (row < 0)
     {
@@ -44,7 +44,7 @@ void nQueensIIHelper(std::vector<std::string>& board, std::vector<char>& columns
     }
 }
 
-int totalNQueens(int n)
+static int totalNQueens(int n)
 {
     std::vector<std::string> board(n, std::string(n, '.'));
     std::vector<char> columns(n, 0);

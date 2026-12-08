@@ -5,7 +5,7 @@
 
 // Stack-based solution
 #if 0
-std::string helper(std::string& s, std::stack<char>& st)
+static std::string helper(std::string& s, std::stack<char>& st)
 {
     for (auto& c : s)
     {
@@ -28,7 +28,7 @@ std::string helper(std::string& s, std::stack<char>& st)
     return newS;
 }
 
-bool backspaceCompare(std::string s, std::string t)
+static bool backspaceCompare(std::string s, std::string t)
 {
     std::stack<char> st;
     return helper(s, st) == helper(t, st);
@@ -37,7 +37,7 @@ bool backspaceCompare(std::string s, std::string t)
 
 // Iterative solution
 #if 1
-bool backspaceCompare(std::string s, std::string t)
+static bool backspaceCompare(std::string s, std::string t)
 {
     int i{ static_cast<int>(s.length()) - 1 };
     int j{ static_cast<int>(t.length()) - 1 };

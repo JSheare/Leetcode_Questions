@@ -5,7 +5,7 @@
 
 // Regular 4Sum
 # if 1
-std::vector<std::vector<int>> fourSum(std::vector<int>& nums, int target)
+static std::vector<std::vector<int>> fourSum(std::vector<int>& nums, int target)
 {
     std::sort(nums.begin(), nums.end());
     std::vector<std::vector<int>> quadruplets;
@@ -46,7 +46,7 @@ std::vector<std::vector<int>> fourSum(std::vector<int>& nums, int target)
 
 // 4Sum via kSum algorithm
 #if 0
-void kSumHelper(std::vector<int>& nums, std::vector<std::vector<int>>& sets, std::vector<int>& path, int l, int r, int k, long target)
+static void kSumHelper(std::vector<int>& nums, std::vector<std::vector<int>>& sets, std::vector<int>& path, int l, int r, int k, long target)
 {
     if (k == 2)
     {
@@ -88,7 +88,7 @@ void kSumHelper(std::vector<int>& nums, std::vector<std::vector<int>>& sets, std
     }
 }
 
-std::vector<std::vector<int>> kSum(std::vector<int>& nums, int target, int k)
+static std::vector<std::vector<int>> kSum(std::vector<int>& nums, int target, int k)
 {
     sort(nums.begin(), nums.end());
     std::vector<int> path;
@@ -98,7 +98,7 @@ std::vector<std::vector<int>> kSum(std::vector<int>& nums, int target, int k)
     return sets;
 }
 
-std::vector<std::vector<int>> fourSum(std::vector<int>& nums, int target)
+static std::vector<std::vector<int>> fourSum(std::vector<int>& nums, int target)
 {
     return kSum(nums, target, 4);
 }

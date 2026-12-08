@@ -7,7 +7,7 @@
 
 // Recursive inorder traversal solution
 #if 1
-void inorderCount(TreeNode* root, int k, int& count, int& kSmall)
+static void inorderCount(TreeNode* root, int k, int& count, int& kSmall)
 {
     if (!root)
         return;
@@ -25,7 +25,7 @@ void inorderCount(TreeNode* root, int k, int& count, int& kSmall)
     inorderCount(root->right, k, count, kSmall);
 }
 
-int kthSmallest(TreeNode* root, int k)
+static int kthSmallest(TreeNode* root, int k)
 {
     int count{ 0 };
     int kSmall{ -1 };
@@ -36,7 +36,7 @@ int kthSmallest(TreeNode* root, int k)
 
 // Iterative (stack) inorder traversal solution
 #if 0
-int kthSmallest(TreeNode* root, int k)
+static int kthSmallest(TreeNode* root, int k)
 {
     std::stack<TreeNode*> s;
     int count{ 0 };

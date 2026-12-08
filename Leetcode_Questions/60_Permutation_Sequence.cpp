@@ -3,7 +3,7 @@
 #include <vector>
 #include <string>
 
-std::string getPermutation(int n, int k)
+static std::string getPermutation(int n, int k)
 {
     std::vector<int> factorials(n + 1, 0);
     factorials[0] = 1;
