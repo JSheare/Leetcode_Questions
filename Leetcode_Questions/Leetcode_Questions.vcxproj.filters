@@ -696,6 +696,9 @@
     <ClCompile Include="117_Populating_Next_Right_Pointers_II.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="118_Pascal%27s_Triangle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BinaryTree.h">
